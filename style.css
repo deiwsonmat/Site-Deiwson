@@ -1,0 +1,54 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Efeito de aparecimento suave */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Animação e sombra nos cartões */
+.animate-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.animate-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Resultado visual */
+#situacao {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+#situacao.superada {
+  color: #2e7d32; /* verde */
+}
+
+#situacao.nao-atingida {
+  color: #c62828; /* vermelho */
+}
+
+/* Botão com animação */
+.btn-success {
+  transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+  transform: scale(1.05);
+  background-color: #43a047;
+}
+
+/* Caixa de resultado */
+#resultado {
+  max-width: 600px;
+  margin: 0 auto;
+}
